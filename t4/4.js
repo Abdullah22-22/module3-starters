@@ -13,3 +13,13 @@ const students = [
     id: '5423679',
   },
 ];
+
+
+const target = document.getElementById('target');
+
+  students.forEach(student => {
+    const option = document.createElement('option');
+      option.value =student.id;
+      option.textContent = student.name
+  target.appendChild(option);
+  });
